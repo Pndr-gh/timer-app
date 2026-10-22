@@ -164,7 +164,6 @@ function start_timer(id){
             else if (id == 2){
                 rest_skip_button();
                 start_timer(1);
-                change_restmode_css();
                 activeTimelineElement_cssChanger();
             }
             
@@ -811,11 +810,9 @@ function change_restmode_css(){
     }
     
     else {
-        if (existingCss){
             existingCss.remove();
 
             console.log('css not changed');
-        }
     }
     
 }
